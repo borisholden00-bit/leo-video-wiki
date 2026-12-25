@@ -1,0 +1,89 @@
+# AI Video Production Workflow Wiki (v2.1)
+
+> Static minimal-tool AI filmmaking pipeline, 7 agent contracts, reusable Series Bible templates, and the **Leo and the Rock** Episode 1 production hub (9:16 short-form, 35.20s, 11 single-action shots). All links below are relative to the site root.
+
+## Core Entry Points
+- [Interactive Visual Wiki (4 UML diagrams + Leo hub)](index.html): Standalone HTML/CSS/JS wiki
+- [Machine-Readable Manifest](manifest.json): Complete JSON index of every hosted file and byte size
+- [Repository README](README.md): Quick-start overview
+
+## Note on Excluded Media
+- Rendered video files (`.mp4`) and audio masters (`.m4a`, `.wav`) are intentionally **excluded** from Git and GitHub Pages. All specs, JSON prompts, scripts, `.SRT` captions, 10 turnaround PNGs, and 22 Gate-A-approved keyframe PNGs are hosted here.
+
+## Formal Specifications
+- [docs/specs/001-video-production-workflow.md](docs/specs/001-video-production-workflow.md)
+- [docs/specs/002-leo-and-the-rock-reference.md](docs/specs/002-leo-and-the-rock-reference.md)
+- [docs/specs/003-github-pages-hosting.md](docs/specs/003-github-pages-hosting.md)
+
+## Agent Contracts (01–07)
+- [agents/01-showrunner.md](agents/01-showrunner.md)
+- [agents/02-art-director.md](agents/02-art-director.md)
+- [agents/03-world-builder.md](agents/03-world-builder.md)
+- [agents/04-continuity-supervisor.md](agents/04-continuity-supervisor.md)
+- [agents/05-keyframe-prompt-engineer.md](agents/05-keyframe-prompt-engineer.md)
+- [agents/06-visual-qa-gatekeeper.md](agents/06-visual-qa-gatekeeper.md)
+- [agents/07-assembly-audio-qa.md](agents/07-assembly-audio-qa.md)
+
+## Leo and the Rock — Bible & Episode 1 Docs
+- [series/leo-and-the-rock/bible/asset_registry.md](series/leo-and-the-rock/bible/asset_registry.md)
+- [series/leo-and-the-rock/bible/lighting_presets.md](series/leo-and-the-rock/bible/lighting_presets.md)
+- [series/leo-and-the-rock/bible/project_config.json](series/leo-and-the-rock/bible/project_config.json)
+- [series/leo-and-the-rock/bible/world_zones.md](series/leo-and-the-rock/bible/world_zones.md)
+- [series/leo-and-the-rock/episodes/ep-001/00_gap_audit.md](series/leo-and-the-rock/episodes/ep-001/00_gap_audit.md)
+- [series/leo-and-the-rock/episodes/ep-001/01_script_lock.md](series/leo-and-the-rock/episodes/ep-001/01_script_lock.md)
+- [series/leo-and-the-rock/episodes/ep-001/02_world_map.md](series/leo-and-the-rock/episodes/ep-001/02_world_map.md)
+- [series/leo-and-the-rock/episodes/ep-001/03_continuity_log.md](series/leo-and-the-rock/episodes/ep-001/03_continuity_log.md)
+- [series/leo-and-the-rock/episodes/ep-001/04_prompts.json](series/leo-and-the-rock/episodes/ep-001/04_prompts.json)
+- [series/leo-and-the-rock/episodes/ep-001/05_qa_report.md](series/leo-and-the-rock/episodes/ep-001/05_qa_report.md)
+- [series/leo-and-the-rock/episodes/ep-001/06_assembly_plan.md](series/leo-and-the-rock/episodes/ep-001/06_assembly_plan.md)
+- [series/leo-and-the-rock/episodes/ep-001/audio/captions.srt](series/leo-and-the-rock/episodes/ep-001/audio/captions.srt)
+- [series/leo-and-the-rock/episodes/ep-001/output/captions.ass](series/leo-and-the-rock/episodes/ep-001/output/captions.ass)
+- [series/leo-and-the-rock/episodes/ep-001/output/list.txt](series/leo-and-the-rock/episodes/ep-001/output/list.txt)
+
+## Leo and the Rock — Canonical Turnaround Sheets (10 PNGs)
+- [assets/leo/BG_Bystanders_turnaround.png](assets/leo/BG_Bystanders_turnaround.png)
+- [assets/leo/BG_TownCrowd_turnaround.png](assets/leo/BG_TownCrowd_turnaround.png)
+- [assets/leo/LEO_Base_turnaround.png](assets/leo/LEO_Base_turnaround.png)
+- [assets/leo/PEBBLE_Base_turnaround.png](assets/leo/PEBBLE_Base_turnaround.png)
+- [assets/leo/PEBBLE_Golem_turnaround.png](assets/leo/PEBBLE_Golem_turnaround.png)
+- [assets/leo/PET_CrystalDragon_turnaround.png](assets/leo/PET_CrystalDragon_turnaround.png)
+- [assets/leo/PET_FireLion_turnaround.png](assets/leo/PET_FireLion_turnaround.png)
+- [assets/leo/PET_NeonTiger_turnaround.png](assets/leo/PET_NeonTiger_turnaround.png)
+- [assets/leo/RIVAL_Base_turnaround.png](assets/leo/RIVAL_Base_turnaround.png)
+- [assets/leo/VEH_IceCreamTruck_turnaround.png](assets/leo/VEH_IceCreamTruck_turnaround.png)
+
+## Leo and the Rock — Episode 1 Gate A Keyframes (22 PNGs)
+- [assets/leo/shots/S01A_end.png](assets/leo/shots/S01A_end.png)
+- [assets/leo/shots/S01A_start.png](assets/leo/shots/S01A_start.png)
+- [assets/leo/shots/S01B_end.png](assets/leo/shots/S01B_end.png)
+- [assets/leo/shots/S01B_start.png](assets/leo/shots/S01B_start.png)
+- [assets/leo/shots/S02A_end.png](assets/leo/shots/S02A_end.png)
+- [assets/leo/shots/S02A_start.png](assets/leo/shots/S02A_start.png)
+- [assets/leo/shots/S02B_end.png](assets/leo/shots/S02B_end.png)
+- [assets/leo/shots/S02B_start.png](assets/leo/shots/S02B_start.png)
+- [assets/leo/shots/S03A_end.png](assets/leo/shots/S03A_end.png)
+- [assets/leo/shots/S03A_start.png](assets/leo/shots/S03A_start.png)
+- [assets/leo/shots/S03B_end.png](assets/leo/shots/S03B_end.png)
+- [assets/leo/shots/S03B_start.png](assets/leo/shots/S03B_start.png)
+- [assets/leo/shots/S04A_end.png](assets/leo/shots/S04A_end.png)
+- [assets/leo/shots/S04A_start.png](assets/leo/shots/S04A_start.png)
+- [assets/leo/shots/S04B_end.png](assets/leo/shots/S04B_end.png)
+- [assets/leo/shots/S04B_start.png](assets/leo/shots/S04B_start.png)
+- [assets/leo/shots/S05A_end.png](assets/leo/shots/S05A_end.png)
+- [assets/leo/shots/S05A_start.png](assets/leo/shots/S05A_start.png)
+- [assets/leo/shots/S05B_end.png](assets/leo/shots/S05B_end.png)
+- [assets/leo/shots/S05B_start.png](assets/leo/shots/S05B_start.png)
+- [assets/leo/shots/S05C_end.png](assets/leo/shots/S05C_end.png)
+- [assets/leo/shots/S05C_start.png](assets/leo/shots/S05C_start.png)
+
+## Reusable Templates (For Future Series)
+- [series-bible/asset_registry.md](series-bible/asset_registry.md)
+- [series-bible/lighting_presets.md](series-bible/lighting_presets.md)
+- [series-bible/project_config.json](series-bible/project_config.json)
+- [series-bible/world_zones.md](series-bible/world_zones.md)
+- [episodes/_template/01_script_lock.md](episodes/_template/01_script_lock.md)
+- [episodes/_template/02_world_map.md](episodes/_template/02_world_map.md)
+- [episodes/_template/03_continuity_log.md](episodes/_template/03_continuity_log.md)
+- [episodes/_template/04_prompts.json](episodes/_template/04_prompts.json)
+- [episodes/_template/05_qa_report.md](episodes/_template/05_qa_report.md)
+- [episodes/_template/06_assembly_plan.md](episodes/_template/06_assembly_plan.md)

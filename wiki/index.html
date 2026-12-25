@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>AI Video Production Workflow Wiki (v2.1)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">V2</div>
+        <div>
+          <p class="brand-title">Video Flow Wiki</p>
+          <p class="brand-sub">Minimal-Tool Pipeline • v2.1</p>
+        </div>
+      </div>
+
+      <div>
+        <div class="nav-group-label">Core</div>
+        <nav class="nav-list">
+          <button class="nav-btn active" data-section="overview"><span class="nav-dot"></span>Overview &amp; Rules</button>
+        </nav>
+      </div>
+
+      <div>
+        <div class="nav-group-label">UML Diagrams</div>
+        <nav class="nav-list">
+          <button class="nav-btn" data-section="uml-activity"><span class="nav-dot"></span>UML 1: Activity Swimlanes</button>
+          <button class="nav-btn" data-section="uml-sequence"><span class="nav-dot"></span>UML 2: Agent Sequence</button>
+          <button class="nav-btn" data-section="uml-state"><span class="nav-dot"></span>UML 3: Shot Lifecycle</button>
+          <button class="nav-btn" data-section="uml-arch"><span class="nav-dot"></span>UML 4: Tool Boundaries</button>
+        </nav>
+      </div>
+
+      <div>
+        <div class="nav-group-label">Series Reference</div>
+        <nav class="nav-list">
+          <button class="nav-btn" data-section="series-leo"><span class="nav-dot"></span>Leo &amp; the Rock</button>
+        </nav>
+      </div>
+
+      <div>
+        <div class="nav-group-label">Reference</div>
+        <nav class="nav-list">
+          <button class="nav-btn" data-section="agents"><span class="nav-dot"></span>Agent Roster (01–07)</button>
+          <button class="nav-btn" data-section="bible"><span class="nav-dot"></span>Series Bible &amp; Templates</button>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="guardrail-pill">NO local video generation — Cloud I2V + Local FFmpeg only.</div>
+        <div>
+          <strong>Claude Index:</strong>
+          <a href="llms.txt" style="color:var(--accent);text-decoration:none;">llms.txt</a> •
+          <a href="manifest.json" style="color:var(--accent);text-decoration:none;">manifest.json</a>
+        </div>
+        <div>Zero-build standalone wiki.<br />Works offline &amp; via <code>file:///</code>.</div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">Menu</button>
+          <span class="topbar-title" id="topbarTitle">Overview &amp; Rules</span>
+        </div>
+        <div class="topbar-actions">
+          <div class="segmented" role="group" aria-label="Format Preset">
+            <button class="seg-btn active" data-preset="short_9x16">9:16 Short-Form</button>
+            <button class="seg-btn" data-preset="long_16x9">16:9 Long-Form</button>
+          </div>
+          <button class="icon-btn" id="themeToggle">Light Mode</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- SECTION 1: OVERVIEW -->
+        <section class="section active" id="sec-overview">
+          <div class="hero">
+            <span class="hero-badge" id="presetBadge">9:16 Short-Form (Default)</span>
+            <h1>Strict AI Filmmaking &amp; Minimal-Tool Workflow</h1>
+            <p>
+              End-to-end production blueprint combining the <strong>v2.0 spatial continuity ruleset</strong> with explicit
+              <strong>Gate A / Gate B Visual QA retry loops</strong>, <strong>user-recorded voiceover</strong> as the primary track,
+              <strong>Gemini Cloud API</strong> for images/SRT/I2V, and <strong>Local FFmpeg</strong> for assembly.
+              Local video generation is explicitly excluded.
+            </p>
+          </div>
+
+          <div class="grid-4">
+            <div class="card">
+              <div class="stat-label">Format &amp; Aspect</div>
+              <div class="stat-value" id="statAspect">9:16 Vertical</div>
+              <div class="stat-note" id="statResolution">1080×1920 @ 30 fps</div>
+            </div>
+            <div class="card">
+              <div class="stat-label">Pacing &amp; Clip Length</div>
+              <div class="stat-value">2.5 WPS (150 WPM)</div>
+              <div class="stat-note" id="statDuration">30–90 s (8–22 shots)</div>
+            </div>
+            <div class="card">
+              <div class="stat-label">Captions</div>
+              <div class="stat-value" style="font-size:15.5px;" id="statCaptions">Karaoke word-by-word (.SRT / .ASS burn-in)</div>
+              <div class="stat-note" id="presetSafeNote">260 px bottom safe margin • Batching: Single Episode</div>
+            </div>
+            <div class="card">
+              <div class="stat-label">Core Tool Count</div>
+              <div class="stat-value">Only 2 External</div>
+              <div class="stat-note">Gemini Cloud API + Local FFmpeg (VO = You)</div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>A. Script Fidelity &amp; Pacing</h3>
+              <ul>
+                <li><strong>Zero Script Drift:</strong> Never rewrite, paraphrase, add, or delete spoken lines. Map visuals 1:1 to exact words.</li>
+                <li><strong>Timing Calibration:</strong> Lock clips at <strong>2.5 WPS (150 WPM)</strong> into <strong>3–5 second</strong> breath-aligned segments.</li>
+                <li><strong>No Unrequested Filler:</strong> Zero invented intro hooks, outro CTAs, transition clips, or extra B-roll.</li>
+                <li><strong>Audio-First:</strong> Record your own <code>.m4a</code>/<code>.wav</code> VO first; use <code>gemini-3.8-flash-tts</code> only as backup.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>B. Spatial Geography &amp; Set Lock</h3>
+              <ul>
+                <li><strong>Master Set Blueprint:</strong> Define space width, lane markings, weather, time of day, and <strong>≥3 permanent landmarks</strong>.</li>
+                <li><strong>Landmark Inheritance:</strong> Every shot prompt includes <strong>≥2 permanent landmarks</strong> relative to the camera angle.</li>
+                <li><strong>Constant Lighting:</strong> Lock one Lighting Preset Card per scene (shadow direction, Kelvin, sky tone).</li>
+                <li><strong>Compass Persistence:</strong> Assign N/S/E/W anchors in <code>series-bible/world_zones.md</code> across episodes.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>C. 180° Axis &amp; Vector Lock</h3>
+              <ul>
+                <li><strong>Axis of Action:</strong> Keep all cameras on the same side of the line unless an explicit on-axis bridge shot is scripted.</li>
+                <li><strong>Explicit Trajectories:</strong> Always specify exact direction (e.g., <em>screen-left to screen-right</em>) and orientation.</li>
+                <li><strong>Cross-Cut Matching:</strong> Preserve moving-subject vectors cleanly across consecutive cuts.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>D. Physics Handoffs &amp; Visual QA Gates</h3>
+              <ul>
+                <li><strong>0.0s → End Anchors:</strong> Match previous shot's final pose/position; strictly <strong>one continuous motion per clip</strong>.</li>
+                <li><strong>Affirmative Visuals Only:</strong> Zero negative phrasing (<code>no</code>, <code>not</code>, <code>without</code>, <code>don't</code>).</li>
+                <li><strong>Gate A (Pre-I2V):</strong> Inspect Start/End PNGs side-by-side before spending Cloud I2V credits.</li>
+                <li><strong>Gate B (Pre-Mux):</strong> Verify vector, asset count, zero morphing, and trim windows on silent <code>.mp4</code> clips.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="code-block-header">
+              <h3 style="margin:0;">Active Preset — Local FFmpeg Assembly Command</h3>
+              <button class="icon-btn" data-copy-el="ffmpegPresetCode">Copy Command</button>
+            </div>
+            <pre id="ffmpegPresetCode"></pre>
+          </div>
+        </section>
+
+        <!-- SECTION 2: UML 1 ACTIVITY -->
+        <section class="section" id="sec-uml-activity">
+          <div class="section-header">
+            <h2>UML 1 — End-to-End Swimlane Activity Diagram</h2>
+            <p>Full workflow across User, Pre-Production Bible Agents (01–04), Gate A Keyframe QA, Cloud I2V &amp; Gate B QA (no local video gen), and Local FFmpeg.</p>
+          </div>
+          <div class="diagram-card">
+            <div class="diagram-toolbar">
+              <span class="badge badge-internal">flowchart TD • 5 Swimlanes</span>
+              <div class="diagram-toolbar-btns">
+                <button class="icon-btn" data-zoom-diagram="umlActivity">Fullscreen / Zoom</button>
+                <button class="icon-btn" data-toggle-src="umlActivity">View Mermaid Source</button>
+                <button class="icon-btn" data-copy-diagram="umlActivity">Copy Mermaid</button>
+              </div>
+            </div>
+            <div class="diagram-stage" id="stage-umlActivity"></div>
+            <div class="diagram-source" id="src-umlActivity"><pre id="src-code-umlActivity"></pre></div>
+          </div>
+        </section>
+
+        <!-- SECTION 3: UML 2 SEQUENCE -->
+        <section class="section" id="sec-uml-sequence">
+          <div class="section-header">
+            <h2>UML 2 — Multi-Agent Sequence Diagram</h2>
+            <p>Exact chronological artifact handoffs and <code>alt</code> retry loops between User, Agents 01–07, Gemini Cloud API, and Local FFmpeg.</p>
+          </div>
+          <div class="diagram-card">
+            <div class="diagram-toolbar">
+              <span class="badge badge-gemini">sequenceDiagram • 10 Participants</span>
+              <div class="diagram-toolbar-btns">
+                <button class="icon-btn" data-zoom-diagram="umlSequence">Fullscreen / Zoom</button>
+                <button class="icon-btn" data-toggle-src="umlSequence">View Mermaid Source</button>
+                <button class="icon-btn" data-copy-diagram="umlSequence">Copy Mermaid</button>
+              </div>
+            </div>
+            <div class="diagram-stage" id="stage-umlSequence"></div>
+            <div class="diagram-source" id="src-umlSequence"><pre id="src-code-umlSequence"></pre></div>
+          </div>
+        </section>
+
+        <!-- SECTION 4: UML 3 STATE -->
+        <section class="section" id="sec-uml-state">
+          <div class="section-header">
+            <h2>UML 3 — Shot Lifecycle State Machine</h2>
+            <p>Every 3–5s shot progresses cleanly through locked QA gates, with bounded retries (max 3) and explicit escalation paths.</p>
+          </div>
+          <div class="diagram-card">
+            <div class="diagram-toolbar">
+              <span class="badge badge-ffmpeg">stateDiagram-v2 • Bounded Retries</span>
+              <div class="diagram-toolbar-btns">
+                <button class="icon-btn" data-zoom-diagram="umlState">Fullscreen / Zoom</button>
+                <button class="icon-btn" data-toggle-src="umlState">View Mermaid Source</button>
+                <button class="icon-btn" data-copy-diagram="umlState">Copy Mermaid</button>
+              </div>
+            </div>
+            <div class="diagram-stage" id="stage-umlState"></div>
+            <div class="diagram-source" id="src-umlState"><pre id="src-code-umlState"></pre></div>
+          </div>
+        </section>
+
+        <!-- SECTION 5: UML 4 ARCHITECTURE -->
+        <section class="section" id="sec-uml-arch">
+          <div class="section-header">
+            <h2>UML 4 — Component &amp; Tool Boundary Architecture</h2>
+            <p>Minimized 3-tier stack separating zero-tool internal agents from the two core dependencies, optional fallbacks, and the explicitly excluded local video gen layer.</p>
+          </div>
+          <div class="diagram-card">
+            <div class="diagram-toolbar">
+              <span class="badge badge-danger">Local Video Gen: EXCLUDED</span>
+              <div class="diagram-toolbar-btns">
+                <button class="icon-btn" data-zoom-diagram="umlArchitecture">Fullscreen / Zoom</button>
+                <button class="icon-btn" data-toggle-src="umlArchitecture">View Mermaid Source</button>
+                <button class="icon-btn" data-copy-diagram="umlArchitecture">Copy Mermaid</button>
+              </div>
+            </div>
+            <div class="diagram-stage" id="stage-umlArchitecture"></div>
+            <div class="diagram-source" id="src-umlArchitecture"><pre id="src-code-umlArchitecture"></pre></div>
+          </div>
+        </section>
+
+        <!-- SECTION 6: AGENT ROSTER -->
+        <section class="section" id="sec-agents">
+          <div class="section-header">
+            <h2>Agent Roster &amp; Contracts (01–07)</h2>
+            <p>All 6 original v2.0 roles plus <strong>Agent 06 (Visual QA Gatekeeper)</strong>. Filter by dependency tier or search by artifact, rule, or model.</p>
+          </div>
+          <div class="filter-bar">
+            <div class="chip-group">
+              <button class="chip active" data-filter="all">All (7)</button>
+              <button class="chip" data-filter="internal">Antigravity Only (2)</button>
+              <button class="chip" data-filter="gemini">Gemini Cloud API (4)</button>
+              <button class="chip" data-filter="ffmpeg">Local FFmpeg (1)</button>
+            </div>
+            <input class="search-input" type="search" id="agentSearch" placeholder="Search agents, models, rules..." />
+          </div>
+          <div class="agent-grid" id="agentGrid"></div>
+        </section>
+
+        <!-- SECTION 7: SERIES BIBLE & TEMPLATES -->
+        <section class="section" id="sec-bible">
+          <div class="section-header">
+            <h2>Series Bible, Workspace Tree &amp; Config Templates</h2>
+            <p>Reusable folder structure and copyable configuration snippet matching the active format toggle.</p>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="code-block-header">
+                <h3 style="margin:0;">Active Preset Config Snippet</h3>
+                <button class="icon-btn" data-copy-el="configPresetCode">Copy JSON</button>
+              </div>
+              <pre id="configPresetCode"></pre>
+            </div>
+            <div class="card">
+              <h3>Starting a New Episode Checklist</h3>
+              <ul>
+                <li><strong>1. Confirm Preset:</strong> Pick <code>short_9x16</code> or <code>long_16x9</code> in <code>series-bible/project_config.json</code>.</li>
+                <li><strong>2. Copy Template:</strong> Duplicate <code>episodes/_template/</code> to <code>episodes/ep-001/</code>.</li>
+                <li><strong>3. Drop Audio:</strong> Place your recorded <code>master_vo.m4a</code> (or <code>.wav</code>) inside <code>audio/</code>.</li>
+                <li><strong>4. Run Agents 01–04:</strong> Lock script, turnarounds, world map, and continuity log before any image call.</li>
+                <li><strong>5. Gate A → Cloud I2V → Gate B:</strong> Pass Start/End PNG checks before rendering silent clips via Cloud I2V.</li>
+                <li><strong>6. Local FFmpeg Mux:</strong> Stitch approved clips, burn or attach captions, and verify final sync.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card" style="padding:0; overflow:hidden;">
+            <table class="tree-table">
+              <thead>
+                <tr>
+                  <th style="width:95px;">Layer</th>
+                  <th>Path (relative to <code>e:\Matthew\</code>)</th>
+                  <th>Purpose / Data Contract</th>
+                </tr>
+              </thead>
+              <tbody id="fileTreeBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- SECTION 8: LEO AND THE ROCK SERIES HUB -->
+        <section class="section" id="sec-series-leo">
+          <div class="hero">
+            <span class="hero-badge">Series Hub • Roblox Daylight Pastel</span>
+            <h1>Leo and the Rock — Episode 1 Reference</h1>
+            <p>
+              Series Bible &amp; Episode 1 production hub for <em>In My Town, Everyone Has a Giant Pet... Except Me</em>
+              (<code>series/leo-and-the-rock/</code>). Locked at <strong>35.20s</strong> across <strong>11 single-action clips</strong>,
+              with all <strong>10 canonical 3D Roblox turnaround sheets QA-passed</strong> and ready for your sign-off before rendering the 22 Start/End Keyframes.
+            </p>
+          </div>
+
+          <div class="grid-4">
+            <div class="card">
+              <div class="stat-label">Trimmed Runtime</div>
+              <div class="stat-value">35.20s Exact</div>
+              <div class="stat-note">Audio: <code>master_vo.m4a</code> (48kHz stereo)</div>
+            </div>
+            <div class="card">
+              <div class="stat-label">Sub-Shot Breakdown</div>
+              <div class="stat-value">11 Single-Action Clips</div>
+              <div class="stat-note">All 11 Gate-0 Locked • 15 .SRT cues</div>
+            </div>
+            <div class="card">
+              <div class="stat-label">Gate A Keyframes</div>
+              <div class="stat-value">22 / 22 Passed</div>
+              <div class="stat-note">11 Start/End pairs ready for Cloud I2V</div>
+            </div>
+            <div class="card">
+              <div class="stat-label">Episode 1 Status</div>
+              <div class="stat-value" id="leoGapSummary">FINAL CUT READY</div>
+              <div class="stat-note">1080×1920 @ 30fps • 35.20s • Captioned</div>
+            </div>
+          </div>
+
+          <div class="section-header">
+            <h2>1. Episode 1 Gap Audit Dashboard</h2>
+            <p>Findings comparing <code>episode-1-script-asset-bible.md</code> against our v2.1 workflow ruleset.</p>
+          </div>
+          <div class="filter-bar">
+            <div class="chip-group">
+              <button class="chip active" data-leo-gap-filter="all">All (7)</button>
+              <button class="chip" data-leo-gap-filter="open">Pending Polish (1)</button>
+              <button class="chip" data-leo-gap-filter="resolved_default">Resolved (6)</button>
+            </div>
+          </div>
+          <div class="gap-grid" id="leoGapGrid"></div>
+
+          <div class="section-header" style="margin-top:26px;">
+            <h2>2. Top-Down World Map &amp; 180° Axis (<code>ZONE_MAIN_AVENUE</code>)</h2>
+            <p>Includes the 3rd East horizon landmark (<code>LM_PARK_ARCHWAY</code>) and locked single-direction sun shadows.</p>
+          </div>
+          <div class="diagram-card">
+            <div class="diagram-toolbar">
+              <span class="badge badge-internal">flowchart TD • 3 Permanent Landmarks</span>
+              <div class="diagram-toolbar-btns">
+                <button class="icon-btn" data-zoom-diagram="umlLeoWorldMap">Fullscreen / Zoom</button>
+                <button class="icon-btn" data-toggle-src="umlLeoWorldMap">View Mermaid Source</button>
+                <button class="icon-btn" data-copy-diagram="umlLeoWorldMap">Copy Mermaid</button>
+              </div>
+            </div>
+            <div class="diagram-stage" id="stage-umlLeoWorldMap"></div>
+            <div class="diagram-source" id="src-umlLeoWorldMap"><pre id="src-code-umlLeoWorldMap"></pre></div>
+          </div>
+          <div class="lighting-banner" id="leoLightingBanner"></div>
+
+          <div class="section-header" style="margin-top:26px;">
+            <h2>3. Visual Asset Registry &amp; Scale Ratios</h2>
+            <p>Proportional height comparison relative to <code>LEO_Base (1.0x)</code> plus exact hex palettes and copyable affirmative prompt blocks.</p>
+          </div>
+          <div class="card" style="margin-bottom:16px;">
+            <h3 style="margin-bottom:12px;">Proportional Scale Ratio Comparison (0.18x → 6.0x)</h3>
+            <div class="scale-chart" id="leoScaleChart"></div>
+          </div>
+          <div class="agent-grid" id="leoAssetGrid"></div>
+
+          <div class="section-header" style="margin-top:26px;">
+            <h2>4. Episode 1 — 35.20s Sub-Shot Timeline (<code>S01A</code>–<code>S05C</code>)</h2>
+            <p>All 11 single-action clips locked to trimmed <code>master_vo.m4a</code>. Green = Locked w/ .SRT, Blue = Silent SFX Impact Beat.</p>
+          </div>
+          <div class="card" style="padding:16px; overflow-x:auto;">
+            <div class="timeline-strip" id="leoTimelineStrip"></div>
+            <table class="tree-table">
+              <thead>
+                <tr>
+                  <th style="width:62px;">Shot</th>
+                  <th style="width:94px;">Timecode</th>
+                  <th style="width:52px;">Dur</th>
+                  <th style="width:128px;">Status</th>
+                  <th style="min-width:210px;">Verbatim Line / Beat</th>
+                  <th style="width:130px;">Vector</th>
+                  <th style="width:130px;">SFX Trigger</th>
+                </tr>
+              </thead>
+              <tbody id="leoTimelineBody"></tbody>
+            </table>
+          </div>
+
+          <div class="section-header" style="margin-top:26px;">
+            <h2>5. Episode 1 — Gate A Keyframe Gallery (11 Pairs / 22 PNGs)</h2>
+            <p>Side-by-side verified 9:16 <strong>Start (0.0s)</strong> &amp; <strong>End</strong> keyframes anchored to <code>S01A/start.png</code>. Click any image to zoom full-size or copy its motion-only Cloud I2V prompt.</p>
+          </div>
+          <div class="kf-grid" id="leoKeyframeGrid"></div>
+
+          <div class="section-header" style="margin-top:26px;">
+            <h2>6. Episode 1 — Final Cut Preview (<code>final_ep001.mp4</code>)</h2>
+            <p>11 Gate-B-approved Google Flow clips upscaled to <strong>1080×1920 @ 30 fps</strong>, synced to your <strong>35.20s</strong> master voiceover, with bold burned-in captions positioned inside the Shorts safe zone.</p>
+          </div>
+          <div class="card" style="display:flex; flex-wrap:wrap; gap:24px; align-items:center; justify-content:center; padding:24px;">
+            <video id="leoFinalVideo" controls playsinline preload="metadata" poster="assets/leo/shots/S01A_start.png" style="width:100%; max-width:340px; border-radius:12px; border:1px solid var(--border); background:#000; box-shadow:var(--shadow);">
+              <source src="assets/leo/final_ep001.mp4" type="video/mp4" onerror="var v=document.getElementById('leoFinalVideo'),n=document.getElementById('leoLocalVideoNote');if(v)v.style.display='none';if(n)n.style.display='block';" />
+              Your browser does not support HTML5 video.
+            </video>
+            <div id="leoLocalVideoNote" style="display:none; max-width:340px; padding:18px; border-radius:12px; border:1px dashed var(--border); background:var(--bg-elev); text-align:center;">
+              <img src="assets/leo/shots/S01A_start.png" alt="Episode 1 poster frame" style="width:100%; max-width:200px; border-radius:8px; margin-bottom:10px; border:1px solid var(--border);" />
+              <div style="font-weight:700; font-size:13.5px; margin-bottom:4px;">Video Stored Locally Only</div>
+              <div style="font-size:12px; color:var(--text-muted);"><code>final_ep001.mp4</code> is intentionally excluded from GitHub Pages hosting. All 10 turnaround PNGs, 22 Gate A keyframes, specs, and JSON prompts are hosted and indexed in <a href="llms.txt" style="color:var(--accent);">llms.txt</a>.</div>
+            </div>
+            <div style="max-width:440px; display:flex; flex-direction:column; gap:12px;">
+              <span class="badge badge-ffmpeg" style="align-self:flex-start;">ALL 11 CLIPS • GATE B PASS</span>
+              <h3 style="margin:0;">Leo and the Rock — Ep. 1</h3>
+              <p style="margin:0; font-size:13.5px; color:var(--text-muted);">
+                <em>"In My Town, Everyone Has a Giant Pet... Except Me"</em><br />
+                Output: <code>1080×1920</code> • <code>30 fps</code> • <code>H.264 / AAC 192k</code> • <code>35.20s</code>
+              </p>
+              <div id="leoDownloadWrap" style="display:flex; gap:10px; flex-wrap:wrap;">
+                <a class="icon-btn" href="assets/leo/final_ep001.mp4" download="Leo_and_the_Rock_Ep01.mp4" style="text-decoration:none;">Download Captioned MP4</a>
+              </div>
+              <p style="margin:0; font-size:12px; color:var(--text-muted);">
+                On the hosted GitHub Pages mirror, <code>.mp4</code> / <code>.m4a</code> files are intentionally excluded to keep the repo fast — inspect all prompts and assets via <a href="manifest.json" style="color:var(--accent);">manifest.json</a>.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Fullscreen Zoom Modal -->
+  <div class="modal" id="diagramModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-bar">
+      <strong id="modalTitle">Diagram</strong>
+      <div class="diagram-toolbar-btns">
+        <button class="icon-btn" id="zoomOut">−</button>
+        <span class="mono" id="zoomLevel" style="font-size:12.5px; min-width:48px; text-align:center;">100%</span>
+        <button class="icon-btn" id="zoomIn">+</button>
+        <button class="icon-btn" id="zoomReset">Reset</button>
+        <button class="icon-btn" id="modalClose">Close (Esc)</button>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-canvas" id="modalCanvas"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="diagrams.js"></script>
+  <script src="series-leo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

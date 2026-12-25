@@ -1,0 +1,25 @@
+# Local video & audio outputs (kept locally on disk, excluded from Git & GitHub Pages)
+*.mp4
+*.m4a
+*.wav
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+
+# Build / staging output
+_site/
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc

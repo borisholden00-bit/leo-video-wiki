@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0.0",
+  "title": "AI Video Production Workflow Wiki & Series Hub",
+  "workflow_version": "2.1",
+  "hosting": "github-pages",
+  "search_indexing": "noindex, nofollow (robots.txt Disallow: /)",
+  "excluded_media": [
+    ".avi",
+    ".m4a",
+    ".mkv",
+    ".mov",
+    ".mp3",
+    ".mp4",
+    ".wav",
+    ".webm"
+  ],
+  "excluded_note": "Final rendered videos (.mp4) and raw audio (.m4a/.wav) are stored locally and intentionally excluded from Git and GitHub Pages.",
+  "entry_points": {
+    "wiki_html": "index.html",
+    "llms_txt": "llms.txt",
+    "manifest_json": "manifest.json",
+    "readme": "README.md",
+    "robots_txt": "robots.txt"
+  },
+  "counts": {
+    "specs": 3,
+    "agents": 7,
+    "leo_docs": 14,
+    "turnaround_pngs": 10,
+    "keyframe_pngs": 22,
+    "template_files": 10
+  },
+  "sections": {
+    "specs": [
+      {
+        "path": "docs/specs/001-video-production-workflow.md",
+        "bytes": 11999
+      },
+      {
+        "path": "docs/specs/002-leo-and-the-rock-reference.md",
+        "bytes": 5086
+      },
+      {
+        "path": "docs/specs/003-github-pages-hosting.md",
+        "bytes": 2394
+      }
+    ],
+    "agents": [
+      {
+        "path": "agents/01-showrunner.md",
+        "bytes": 2167
+      },
+      {
+        "path": "agents/02-art-director.md",
+        "bytes": 1926
+      },
+      {
+        "path": "agents/03-world-builder.md",
+        "bytes": 2014
+      },
+      {
+        "path": "agents/04-continuity-supervisor.md",
+        "bytes": 2253
+      },
+      {
+        "path": "agents/05-keyframe-prompt-engineer.md",
+        "bytes": 2744
+      },
+      {
+        "path": "agents/06-visual-qa-gatekeeper.md",
+        "bytes": 2817
+      },
+      {
+        "path": "agents/07-assembly-audio-qa.md",
+        "bytes": 2766
+      }
+    ],
+    "series_leo_and_the_rock": {
+      "docs_and_schemas": [
+        {
+          "path": "series/leo-and-the-rock/bible/asset_registry.md",
+          "bytes": 5683
+        },
+        {
+          "path": "series/leo-and-the-rock/bible/lighting_presets.md",
+          "bytes": 1233
+        },
+        {
+          "path": "series/leo-and-the-rock/bible/project_config.json",
+          "bytes": 2437
+        },
+        {
+          "path": "series/leo-and-the-rock/bible/world_zones.md",
+          "bytes": 2467
+        },
+        {
+          "path": "series/leo-and-the-rock/episodes/ep-001/00_gap_audit.md",
+          "bytes": 2294
+        },
+        {
+          "path": "series/leo-and-the-rock/episodes/ep-001/01_script_lock.md",
+          "bytes": 2960
+        },
+        {
+          "path": "series/leo-and-the-rock/episodes/ep-001/02_world_map.md",
+          "bytes": 1846
+        },
+        {
+          "path": "series/leo-and-the-rock/episodes/ep-001/03_continuity_log.md",
+          "bytes": 4919
+        },
+        {
+          "path": "series/leo-and-the-rock/episodes/ep-001/04_prompts.json",
+          "bytes": 27105
+        },
+        {
+          "path": "series/leo-and-the-rock/episodes/ep-001/05_qa_report.md",
+          "bytes": 2583
+        },
+        {
+          "path": "series/leo-and-the-rock/episodes/ep-001/06_assembly_plan.md",
+          "bytes": 1017
+        },
+        {
+          "path": "series/leo-and-the-rock/episodes/ep-001/audio/captions.srt",
+          "bytes": 943
+        },
+        {
+          "path": "series/leo-and-the-rock/episodes/ep-001/output/captions.ass",
+          "bytes": 2022
+        },
+        {
+          "path": "series/leo-and-the-rock/episodes/ep-001/output/list.txt",
+          "bytes": 374
+        }
+      ],
+      "turnaround_sheets": [
+        {
+          "path": "assets/leo/BG_Bystanders_turnaround.png",
+          "bytes": 726433
+        },
+        {
+          "path": "assets/leo/BG_TownCrowd_turnaround.png",
+          "bytes": 874861
+        },
+        {
+          "path": "assets/leo/LEO_Base_turnaround.png",
+          "bytes": 771239
+        },
+        {
+          "path": "assets/leo/PEBBLE_Base_turnaround.png",
+          "bytes": 712251
+        },
+        {
+          "path": "assets/leo/PEBBLE_Golem_turnaround.png",
+          "bytes": 1009259
+        },
+        {
+          "path": "assets/leo/PET_CrystalDragon_turnaround.png",
+          "bytes": 767624
+        },
+        {
+          "path": "assets/leo/PET_FireLion_turnaround.png",
+          "bytes": 891484
+        },
+        {
+          "path": "assets/leo/PET_NeonTiger_turnaround.png",
+          "bytes": 776712
+        },
+        {
+          "path": "assets/leo/RIVAL_Base_turnaround.png",
+          "bytes": 869953
+        },
+        {
+          "path": "assets/leo/VEH_IceCreamTruck_turnaround.png",
+          "bytes": 773728
+        }
+      ],
+      "ep001_keyframes": [
+        {
+          "path": "assets/leo/shots/S01A_end.png",
+          "bytes": 1177220
+        },
+        {
+          "path": "assets/leo/shots/S01A_start.png",
+          "bytes": 1121882
+        },
+        {
+          "path": "assets/leo/shots/S01B_end.png",
+          "bytes": 1177956
+        },
+        {
+          "path": "assets/leo/shots/S01B_start.png",
+          "bytes": 1130901
+        },
+        {
+          "path": "assets/leo/shots/S02A_end.png",
+          "bytes": 1139277
+        },
+        {
+          "path": "assets/leo/shots/S02A_start.png",
+          "bytes": 1205878
+        },
+        {
+          "path": "assets/leo/shots/S02B_end.png",
+          "bytes": 1156584
+        },
+        {
+          "path": "assets/leo/shots/S02B_start.png",
+          "bytes": 1161141
+        },
+        {
+          "path": "assets/leo/shots/S03A_end.png",
+          "bytes": 1162204
+        },
+        {
+          "path": "assets/leo/shots/S03A_start.png",
+          "bytes": 1197868
+        },
+        {
+          "path": "assets/leo/shots/S03B_end.png",
+          "bytes": 1196523
+        },
+        {
+          "path": "assets/leo/shots/S03B_start.png",
+          "bytes": 1154313
+        },
+        {
+          "path": "assets/leo/shots/S04A_end.png",
+          "bytes": 1128563
+        },
+        {
+          "path": "assets/leo/shots/S04A_start.png",
+          "bytes": 1100337
+        },
+        {
+          "path": "assets/leo/shots/S04B_end.png",
+          "bytes": 1194987
+        },
+        {
+          "path": "assets/leo/shots/S04B_start.png",
+          "bytes": 1204649
+        },
+        {
+          "path": "assets/leo/shots/S05A_end.png",
+          "bytes": 1186845
+        },
+        {
+          "path": "assets/leo/shots/S05A_start.png",
+          "bytes": 1144513
+        },
+        {
+          "path": "assets/leo/shots/S05B_end.png",
+          "bytes": 1319565
+        },
+        {
+          "path": "assets/leo/shots/S05B_start.png",
+          "bytes": 1227569
+        },
+        {
+          "path": "assets/leo/shots/S05C_end.png",
+          "bytes": 1188638
+        },
+        {
+          "path": "assets/leo/shots/S05C_start.png",
+          "bytes": 1200995
+        }
+      ]
+    },
+    "reusable_templates": {
+      "series_bible": [
+        {
+          "path": "series-bible/asset_registry.md",
+          "bytes": 2232
+        },
+        {
+          "path": "series-bible/lighting_presets.md",
+          "bytes": 2056
+        },
+        {
+          "path": "series-bible/project_config.json",
+          "bytes": 2002
+        },
+        {
+          "path": "series-bible/world_zones.md",
+          "bytes": 1632
+        }
+      ],
+      "episode_template": [
+        {
+          "path": "episodes/_template/01_script_lock.md",
+          "bytes": 1252
+        },
+        {
+          "path": "episodes/_template/02_world_map.md",
+          "bytes": 1165
+        },
+        {
+          "path": "episodes/_template/03_continuity_log.md",
+          "bytes": 1805
+        },
+        {
+          "path": "episodes/_template/04_prompts.json",
+          "bytes": 1412
+        },
+        {
+          "path": "episodes/_template/05_qa_report.md",
+          "bytes": 1359
+        },
+        {
+          "path": "episodes/_template/06_assembly_plan.md",
+          "bytes": 1609
+        }
+      ]
+    }
+  }
+}

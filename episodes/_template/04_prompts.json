@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.1.0",
+  "episode_id": "ep-XXX",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "image_model": "gemini-nano-banana-3",
+  "cloud_i2v_model": "gemini-omni-1.2-flash",
+  "local_video_generation": false,
+  "shots": [
+    {
+      "shot_id": "S01",
+      "duration_seconds": 4.0,
+      "attempt": 1,
+      "status": "SCRIPT_LOCKED",
+      "reference_turnarounds": [
+        "series-bible/assets/HERO_Base_turnaround.png",
+        "series-bible/assets/COMPANION_Base_turnaround.png"
+      ],
+      "landmarks": ["LM_BAKERY_TEAL", "LM_CLOCK_TOWER"],
+      "lighting_preset": "DAYLIGHT_SUNNY",
+      "screen_vector": "screen-left to screen-right",
+      "start_frame_prompt": "Affirmative-only static image prompt matching 0.0s anchor, exact hex colors, headcounts, scale ratios, 2+ landmarks, and lighting preset.",
+      "end_frame_prompt": "Affirmative-only static image prompt matching End anchor after the single continuous physical action, preserving camera side, landmarks, and lighting.",
+      "motion_only_i2v_prompt": "Smooth single continuous motion from start frame to end frame moving screen-left to screen-right; steady camera tracking slightly right; natural stride momentum.",
+      "outputs": {
+        "start_frame": "shots/S01/start.png",
+        "end_frame": "shots/S01/end.png",
+        "silent_clip": "shots/S01/clip.mp4"
+      },
+      "qa_notes": ""
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+[Script Info]
+Title: Leo and the Rock — Episode 1
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,74,&H00FFFFFF,&H0000FFFF,&H0010141E,&H80000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,300,1
+Style: Rival,Arial Black,74,&H0055D4FF,&H0000FFFF,&H0010141E,&H80000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,300,1
+Style: Crowd,Arial Black,78,&H0066F5FF,&H0000FFFF,&H0010141E,&H80000000,-1,0,0,0,100,100,0,0,1,7,4,2,80,80,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.13,0:00:01.03,Default,,0,0,0,,In my town,
+Dialogue: 0,0:00:01.32,0:00:03.00,Default,,0,0,0,,everyone gets a giant\Nglowing pet.
+Dialogue: 0,0:00:03.98,0:00:05.84,Default,,0,0,0,,Except mine\Nwas a ROCK.
+Dialogue: 0,0:00:06.28,0:00:08.76,Rival,,0,0,0,,Ha! Look at the pebble,\Nhe can't even do a trick!
+Dialogue: 0,0:00:10.04,0:00:11.20,Default,,0,0,0,,Everyone laughed.
+Dialogue: 0,0:00:11.50,0:00:13.10,Default,,0,0,0,,Even my shoes\Ngot roasted.
+Dialogue: 0,0:00:13.80,0:00:17.44,Default,,0,0,0,,Till one day, a runaway\Nice cream truck headed\Nstraight for the park!
+Dialogue: 0,0:00:18.30,0:00:19.50,Default,,0,0,0,,And every giant pet...
+Dialogue: 0,0:00:20.64,0:00:21.45,Default,,0,0,0,,RAN AWAY.
+Dialogue: 0,0:00:22.09,0:00:24.08,Default,,0,0,0,,That's when Pebble's\Neyes started glowing.
+Dialogue: 0,0:00:24.98,0:00:25.54,Default,,0,0,0,,Turns out...
+Dialogue: 0,0:00:26.06,0:00:27.31,Default,,0,0,0,,he wasn't a rock AT ALL!
+Dialogue: 0,0:00:29.80,0:00:32.35,Crowd,,0,0,0,,Go Pebble!\NFree ice cream for life!
+Dialogue: 0,0:00:32.68,0:00:34.02,Default,,0,0,0,,Now that everyone\Nwants a pet rock,
+Dialogue: 0,0:00:34.33,0:00:35.00,Default,,0,0,0,,what would YOU pick?

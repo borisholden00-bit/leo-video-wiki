@@ -1,0 +1,66 @@
+name: Deploy Wiki to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Assemble static _site bundle (wiki + docs + assets, excluding video/audio)
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp -r wiki/. _site/
+          mkdir -p _site/docs _site/agents _site/series _site/series-bible _site/episodes
+          cp -r docs/. _site/docs/
+          cp -r agents/. _site/agents/
+          cp -r series/. _site/series/
+          cp -r series-bible/. _site/series-bible/
+          cp -r episodes/_template _site/episodes/_template
+          cp README.md _site/README.md
+          # Safety guard: ensure no video/audio binaries or duplicate series PNGs enter the Pages artifact
+          find _site -type f \( -iname '*.mp4' -o -iname '*.m4a' -o -iname '*.wav' -o -iname '*.mov' -o -iname '*.avi' -o -iname '*.mp3' \) -delete
+          find _site/series -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' \) -delete
+          touch _site/.nojekyll
+
+      - name: Verify Claude index files exist
+        run: |
+          test -f _site/index.html
+          test -f _site/llms.txt
+          test -f _site/manifest.json
+          test -f _site/robots.txt
+          test -f _site/.nojekyll
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

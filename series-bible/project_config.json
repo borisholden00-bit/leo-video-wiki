@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.1.0",
+  "project_name": "Untitled AI Video Series",
+  "active_preset": "short_9x16",
+  "pacing": {
+    "target_wps": 2.5,
+    "target_wpm": 150,
+    "min_clip_seconds": 3,
+    "max_clip_seconds": 5,
+    "allow_unrequested_filler": false,
+    "affirmative_visuals_only": true,
+    "one_action_per_clip": true
+  },
+  "audio": {
+    "primary_vo_source": "user_recorded",
+    "accepted_vo_formats": [".m4a", ".wav"],
+    "backup_tts_model": "gemini-3.8-flash-tts",
+    "srt_transcription_model": "gemini-transcribe-1",
+    "optional_music_model": "lyria-4"
+  },
+  "tooling_boundaries": {
+    "orchestration_and_qa": "antigravity_internal",
+    "image_generation_model": "gemini-nano-banana-3",
+    "primary_cloud_i2v_model": "gemini-omni-1.2-flash",
+    "optional_cloud_i2v_fallbacks": ["kling", "runway"],
+    "local_video_generation": false,
+    "local_video_generation_note": "Explicitly disabled due to reliability and quality issues in prior local tests.",
+    "local_assembly_tool": "ffmpeg",
+    "optional_manual_nle": ["capcut", "premiere"]
+  },
+  "qa_gates": {
+    "gate_a_keyframe_max_retries": 3,
+    "gate_b_i2v_max_retries": 3,
+    "require_min_landmarks_per_shot": 2,
+    "require_min_landmarks_per_zone": 3
+  },
+  "presets": {
+    "short_9x16": {
+      "label": "Short-Form Episodic (9:16 Vertical)",
+      "aspect_ratio": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "typical_duration_seconds": [30, 90],
+      "shot_batching": "single_episode",
+      "caption_style": "karaoke_word_by_word",
+      "caption_burn_in": true,
+      "safe_margin_bottom_px": 260
+    },
+    "long_16x9": {
+      "label": "Long-Form Landscape (16:9 Horizontal)",
+      "aspect_ratio": "16:9",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "typical_duration_seconds": [180, 720],
+      "shot_batching": "by_chapter",
+      "caption_style": "clean_lower_third",
+      "caption_burn_in": false,
+      "safe_margin_bottom_px": 72
+    }
+  }
+}

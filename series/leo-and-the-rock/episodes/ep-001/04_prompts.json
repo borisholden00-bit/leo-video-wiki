@@ -1,0 +1,307 @@
+{
+  "schema_version": "2.1.0",
+  "series_slug": "leo-and-the-rock",
+  "episode_id": "ep-001",
+  "episode_title": "In My Town, Everyone Has a Giant Pet... Except Me",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "target_total_seconds": 35.2,
+  "image_model": "gemini-nano-banana-3",
+  "cloud_i2v_model": "gemini-omni-1.2-flash",
+  "local_video_generation": false,
+  "lighting_preset": "DAYLIGHT_ROBLOX_PASTEL",
+  "lighting_snippet": "bright late-morning 5600K sunlight from upper-right-front at 50 degrees elevation casting short soft shadows consistently toward screen-left-rear, clear pale pastel-blue sky (#BAE6FD) with blocky white clouds",
+  "shots": [
+    {
+      "shot_id": "S01A",
+      "timecode": "0.00-3.30",
+      "duration_seconds": 3.3,
+      "attempt": 1,
+      "status": "MUXED_FINAL",
+      "reference_turnarounds": [
+        "series/leo-and-the-rock/bible/assets/LEO_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PEBBLE_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PET_NeonTiger_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PET_CrystalDragon_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/BG_Bystanders_turnaround.png"
+      ],
+      "landmarks": [
+        "LM_MINT_STOREFRONT",
+        "LM_LAMPS_TREES",
+        "LM_PARK_ARCHWAY"
+      ],
+      "screen_vector": "slow 6 percent push-in straight toward Leo",
+      "start_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, eye-level medium-wide shot on tan concrete sidewalk (#E7D5B8) looking across a sunlit pastel suburban avenue: one solitary plain blocky Roblox avatar Leo with smooth yellow head (#FACC15), solid bright blue torso (#2563EB), yellow C-clamp hands (#FACC15), dark charcoal-gray legs (#374151), plain scuffed slate-gray blocky sneakers (#6B7280) with white soles (#F3F4F6), slight smirk, holding one curved red leash (#DC2626) attached to one small rounded matte gray pebble (#9CA3AF) with white googly eyes (#FFFFFF) and black pupils (#111827); one giant glowing cyan-and-cobalt neon tiger (#06B6D4, #1D4ED8) screen-left midground, one floating icy-blue and lavender crystal dragon (#7DD3FC, #C4B5FD) screen-right midground, distant crowned purple-jacket bystander and red-cap green-shirt bystander along far sidewalk; mint-green awning storefront (#6EE7B7) left, green fluted streetlamps (#166534) and blocky voxel trees (#22C55E) right curb, pastel stone park archway at far right horizon; bright late-morning 5600K sunlight from upper-right-front at 50 degrees elevation casting short soft shadows consistently toward screen-left-rear, clear pale pastel-blue sky (#BAE6FD) with blocky white clouds.",
+      "end_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, 6 percent closer medium shot on identical sidewalk camera axis: Leo centered holding taut red leash (#DC2626) extending downward toward the single matte gray googly-eyed pebble (#9CA3AF), glowing neon tiger (#06B6D4) framing screen-left background, floating crystal dragon (#7DD3FC) framing screen-right background; identical mint-green storefront (#6EE7B7), green streetlamps (#166534), blocky voxel trees (#22C55E), far right park archway, and consistent 5600K sunlight casting soft short shadows screen-left-rear.",
+      "motion_only_i2v_prompt": "Smooth slow 6 percent dolly push-in straight toward Leo on the sidewalk while giant glowing pets drift gently in midground depth; steady level framing, natural idle posture, crisp locked daylight shadows.",
+      "outputs": {
+        "start_frame": "shots/S01A/start.png",
+        "end_frame": "shots/S01A/end.png",
+        "silent_clip": "shots/S01A/clip.mp4"
+      },
+      "qa_notes": ""
+    },
+    {
+      "shot_id": "S01B",
+      "timecode": "3.30-6.05",
+      "duration_seconds": 2.75,
+      "attempt": 1,
+      "status": "MUXED_FINAL",
+      "reference_turnarounds": [
+        "series/leo-and-the-rock/bible/assets/LEO_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PEBBLE_Base_turnaround.png"
+      ],
+      "landmarks": [
+        "LM_MINT_STOREFRONT",
+        "LM_LAMPS_TREES"
+      ],
+      "screen_vector": "smooth downward tilt onto Pebble",
+      "start_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, medium shot matching S01A end frame on tan concrete sidewalk (#E7D5B8): Leo's solid blue torso (#2563EB), dark charcoal-gray legs (#374151), scuffed slate-gray blocky sneakers (#6B7280) with white soles (#F3F4F6), curved red leash (#DC2626) leading downward to one single small rounded matte gray pebble (#9CA3AF) with two large white googly eyes (#FFFFFF) and black pupils (#111827); soft-focus mint-green storefront (#6EE7B7) upper left, green streetlamp base and voxel trees (#166534, #22C55E) right curb; bright late-morning 5600K sunlight from upper-right-front at 50 degrees elevation casting short soft shadows consistently toward screen-left-rear.",
+      "end_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, tight low-angle hero close-up on tan concrete sidewalk expansion joints (#E7D5B8): one single small rounded matte gray pebble (#9CA3AF) with large white cartoon googly eyes (#FFFFFF) and solid black pupils (#111827), red leash clasp (#DC2626) resting atop it, Leo's scuffed slate-gray blocky sneakers (#6B7280) behind; soft blurred mint-green storefront (#6EE7B7) background left and green curb trees (#22C55E) right; identical 5600K sunlight and short shadows falling screen-left-rear.",
+      "motion_only_i2v_prompt": "Single smooth downward camera tilt following the red leash straight onto the tiny matte gray pebble resting on the sidewalk; subtle googly-eye wobble settle, locked lighting and sidewalk geometry.",
+      "outputs": {
+        "start_frame": "shots/S01B/start.png",
+        "end_frame": "shots/S01B/end.png",
+        "silent_clip": "shots/S01B/clip.mp4"
+      },
+      "qa_notes": ""
+    },
+    {
+      "shot_id": "S02A",
+      "timecode": "6.05-9.25",
+      "duration_seconds": 3.2,
+      "attempt": 1,
+      "status": "MUXED_FINAL",
+      "reference_turnarounds": [
+        "series/leo-and-the-rock/bible/assets/LEO_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PEBBLE_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/RIVAL_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PET_FireLion_turnaround.png"
+      ],
+      "landmarks": [
+        "LM_MINT_STOREFRONT",
+        "LM_LAMPS_TREES"
+      ],
+      "screen_vector": "intentional reveal cut; Rival gestures rightward from screen-left",
+      "start_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, front medium-wide shot on tan concrete sidewalk (#E7D5B8): Leo centered looking down sadly holding red leash (#DC2626) clipped to one small matte gray googly-eyed pebble (#9CA3AF); on screen-left one blocky Rival avatar in bright red varsity jacket (#DC2626) with white letter R patch (#FFFFFF), crimson cap (#B91C1C), dark sunglasses (#111827), and blue jeans (#3B82F6) starting to laugh beside one roaring blocky orange-and-gold Fire Lion (#F97316, #FBBF24) with glowing ember mane seams (#FDE047); matching mint-green storefront (#6EE7B7) left, green fluted streetlamps (#166534) and voxel trees (#22C55E) right; bright late-morning 5600K sunlight from upper-right-front at 50 degrees elevation casting short soft shadows consistently toward screen-left-rear, clear pale pastel-blue sky (#BAE6FD).",
+      "end_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, slightly tighter medium shot on identical sidewalk axis: Rival on screen-left fully pointing right and laughing hard, Fire Lion jaws wide in roaring stance emitting warm golden ember rim glow, Leo center-right downcast holding red leash (#DC2626) connected to one single matte gray pebble (#9CA3AF); identical mint-green storefront (#6EE7B7), green streetlamps (#166534), blocky voxel trees (#22C55E), and consistent 5600K sunlight casting soft shadows screen-left-rear.",
+      "motion_only_i2v_prompt": "Slow 7 percent dolly push-in along the sidewalk axis as the Rival raises his pointing arm laughing mockingly from screen-left and the Fire Lion expands a single roaring jaw movement; Leo bows head slightly keeping Pebble anchored.",
+      "outputs": {
+        "start_frame": "shots/S02A/start.png",
+        "end_frame": "shots/S02A/end.png",
+        "silent_clip": "shots/S02A/clip.mp4"
+      },
+      "qa_notes": "Intentional Reveal Cut from S01B. Rival spoken dialogue cue."
+    },
+    {
+      "shot_id": "S02B",
+      "timecode": "9.25-13.45",
+      "duration_seconds": 4.2,
+      "attempt": 1,
+      "status": "MUXED_FINAL",
+      "reference_turnarounds": [
+        "series/leo-and-the-rock/bible/assets/LEO_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PEBBLE_Base_turnaround.png"
+      ],
+      "landmarks": [
+        "LM_MINT_STOREFRONT",
+        "LM_LAMPS_TREES"
+      ],
+      "screen_vector": "low 8 percent push-in on Leo sneakers and Pebble",
+      "start_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, low-angle medium-close shot on tan concrete sidewalk (#E7D5B8): Leo's dark charcoal-gray blocky legs (#374151) standing in plain scuffed slate-gray blocky sneakers (#6B7280) with bright white flat soles (#F3F4F6), one small matte gray googly-eyed pebble (#9CA3AF) clipped to red leash (#DC2626) beside the left shoe; warm golden-orange firelight flicker from off-frame screen-left brushing the sneaker side; mint-green storefront (#6EE7B7) distant left, green streetlamp base and voxel trees (#166534, #22C55E) right curb; bright late-morning 5600K sunlight from upper-right-front at 50 degrees elevation casting short soft shadows consistently toward screen-left-rear.",
+      "end_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, tight low-angle push-in frame centered on Leo's scuffed slate-gray blocky sneakers (#6B7280, #F3F4F6) and the single matte gray googly-eyed pebble (#9CA3AF) on its red leash (#DC2626), subtle warm amber ember sheen grazing the left sneaker toe, identical mint-green storefront (#6EE7B7) left blur and green streetlamp/voxel tree curb (#166534, #22C55E) right; consistent 5600K daylight shadows screen-left-rear.",
+      "motion_only_i2v_prompt": "Single steady 8 percent low-angle push-in straight toward Leo's scuffed sneakers and Pebble while subtle warm ember light flickers across the left edge of the concrete and sneakers.",
+      "outputs": {
+        "start_frame": "shots/S02B/start.png",
+        "end_frame": "shots/S02B/end.png",
+        "silent_clip": "shots/S02B/clip.mp4"
+      },
+      "qa_notes": ""
+    },
+    {
+      "shot_id": "S03A",
+      "timecode": "13.45-17.80",
+      "duration_seconds": 4.35,
+      "attempt": 1,
+      "status": "MUXED_FINAL",
+      "reference_turnarounds": [
+        "series/leo-and-the-rock/bible/assets/LEO_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PEBBLE_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/VEH_IceCreamTruck_turnaround.png"
+      ],
+      "landmarks": [
+        "LM_MINT_STOREFRONT",
+        "LM_LAMPS_TREES",
+        "LM_PARK_ARCHWAY"
+      ],
+      "screen_vector": "screen-left to screen-right (hazard approaching park archway)",
+      "start_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, sidewalk-axis medium-wide shot across sunlit two-lane asphalt roadway (#4B5563): Leo anchored center-right sidewalk turning head sharply toward screen-left in shock holding red leash (#DC2626) attached to one matte gray googly-eyed pebble (#9CA3AF); one blocky pastel-pink (#F9A8D4) and cream (#FEF3C7) ice cream truck with waffle-cone roof prop (#FDE68A, #F472B6) entering fast from far screen-left kicking up blocky light-gray dust puffs (#E5E7EB); mint-green storefront (#6EE7B7) left midground, dark green fluted streetlamps (#166534) and voxel trees (#22C55E) right curb, pastel stone park archway visible at far right horizon; bright late-morning 5600K sunlight from upper-right-front at 50 degrees elevation casting short soft shadows consistently toward screen-left-rear, clear pale pastel-blue sky (#BAE6FD).",
+      "end_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, matching sidewalk-axis medium-wide shot: runaway pastel-pink and cream ice cream truck (#F9A8D4, #FEF3C7) surged across center-right roadway heading directly toward the pastel stone park archway at screen-right horizon trailing thick blocky dust plumes (#E5E7EB); Leo braced on sidewalk center-right holding red leash (#DC2626) and single matte gray googly-eyed pebble (#9CA3AF); identical mint-green storefront (#6EE7B7), green streetlamps (#166534), voxel trees (#22C55E), and consistent 5600K shadows screen-left-rear.",
+      "motion_only_i2v_prompt": "Single continuous speeding motion: runaway pastel ice cream truck races from screen-left to screen-right along the asphalt roadway toward the park archway with spinning wheels and trailing blocky dust clouds; subtle steady handheld tremor, Leo stays braced on sidewalk.",
+      "outputs": {
+        "start_frame": "shots/S03A/start.png",
+        "end_frame": "shots/S03A/end.png",
+        "silent_clip": "shots/S03A/clip.mp4"
+      },
+      "qa_notes": "SFX ~14.2s trimmed: tire screech + distorted jingle."
+    },
+    {
+      "shot_id": "S03B",
+      "timecode": "17.80-21.70",
+      "duration_seconds": 3.9,
+      "attempt": 1,
+      "status": "MUXED_FINAL",
+      "reference_turnarounds": [
+        "series/leo-and-the-rock/bible/assets/LEO_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PEBBLE_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PET_FireLion_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PET_NeonTiger_turnaround.png"
+      ],
+      "landmarks": [
+        "LM_MINT_STOREFRONT",
+        "LM_LAMPS_TREES"
+      ],
+      "screen_vector": "screen-right to screen-left (giant pets fleeing away from park)",
+      "start_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, sidewalk-axis medium-wide shot on sunlit avenue: Leo braced center-right sidewalk holding red leash (#DC2626) attached to one matte gray googly-eyed pebble (#9CA3AF); along the asphalt roadway midground, one blocky orange-and-gold Fire Lion (#F97316, #FBBF24) and one cyan-and-cobalt Neon Tiger (#06B6D4, #1D4ED8) crouched in startled panic facing screen-left; mint-green storefront (#6EE7B7) left, green fluted streetlamps (#166534) and blocky voxel trees (#22C55E) right curb; bright late-morning 5600K sunlight from upper-right-front at 50 degrees elevation casting short soft shadows consistently toward screen-left-rear, clear pale pastel-blue sky (#BAE6FD).",
+      "end_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, identical sidewalk-axis medium-wide framing: Fire Lion (#F97316) and Neon Tiger (#06B6D4) sprinting rapidly toward the far screen-left edge leaving puffy blocky gray dust clouds (#E5E7EB) across the clear right roadway; Leo standing calm beside one intact matte gray googly-eyed pebble (#9CA3AF) on its red leash (#DC2626); matching mint-green storefront (#6EE7B7), green streetlamps (#166534), voxel trees (#22C55E), and consistent 5600K daylight shadows screen-left-rear.",
+      "motion_only_i2v_prompt": "Single rapid fleeing motion: Fire Lion and Neon Tiger bolt simultaneously from screen-right to screen-left kicking up dust puffs as they race off frame; steady sidewalk camera, Leo stands firm with Pebble.",
+      "outputs": {
+        "start_frame": "shots/S03B/start.png",
+        "end_frame": "shots/S03B/end.png",
+        "silent_clip": "shots/S03B/clip.mp4"
+      },
+      "qa_notes": "SFX ~20.8s trimmed: cartoon boing."
+    },
+    {
+      "shot_id": "S04A",
+      "timecode": "21.70-24.50",
+      "duration_seconds": 2.8,
+      "attempt": 1,
+      "status": "MUXED_FINAL",
+      "reference_turnarounds": [
+        "series/leo-and-the-rock/bible/assets/LEO_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PEBBLE_Base_turnaround.png"
+      ],
+      "landmarks": [
+        "LM_LAMPS_TREES",
+        "LM_PARK_ARCHWAY"
+      ],
+      "screen_vector": "tight upward energy lift as Pebble eyes ignite icy-cyan",
+      "start_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, tight low-angle shot on tan concrete sidewalk (#E7D5B8): one small rounded matte gray pebble (#9CA3AF) with two large white googly eyes (#FFFFFF) and black pupils (#111827) just beginning to glow bright icy-cyan (#38BDF8), red leash clasp (#DC2626) still attached, Leo's scuffed slate-gray sneakers (#6B7280) behind; green fluted streetlamp base and voxel trees (#166534, #22C55E) right curb, pastel stone park archway blurred far right; bright late-morning 5600K sunlight from upper-right-front at 50 degrees elevation casting short soft shadows consistently toward screen-left-rear.",
+      "end_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, tight low-angle shot matching sidewalk axis: the matte gray pebble (#9CA3AF) now levitating waist-high surrounded by glowing icy-cyan crystalline sparks (#38BDF8, #F8FAFC), both googly eyes radiating vivid cyan energy beams, unclipped red leash clasp (#DC2626) trailing gently below; identical green streetlamp, voxel trees (#22C55E), far right park archway, and consistent 5600K daylight shadows screen-left-rear.",
+      "motion_only_i2v_prompt": "Single upward magical lift: Pebble's googly eyes blaze bright icy-cyan, the red clasp pops open, and Pebble rises smoothly waist-high radiating swirling cyan crystal sparks; steady slight upward camera follow.",
+      "outputs": {
+        "start_frame": "shots/S04A/start.png",
+        "end_frame": "shots/S04A/end.png",
+        "silent_clip": "shots/S04A/clip.mp4"
+      },
+      "qa_notes": ""
+    },
+    {
+      "shot_id": "S04B",
+      "timecode": "24.50-27.40",
+      "duration_seconds": 2.9,
+      "attempt": 1,
+      "status": "MUXED_FINAL",
+      "reference_turnarounds": [
+        "series/leo-and-the-rock/bible/assets/LEO_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PEBBLE_Golem_turnaround.png"
+      ],
+      "landmarks": [
+        "LM_MINT_STOREFRONT",
+        "LM_PARK_ARCHWAY"
+      ],
+      "screen_vector": "dramatic low tilt-up reveal of 20-ft Diamond Golem",
+      "start_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, wide low-angle shot from sidewalk looking across asphalt roadway (#4B5563): bright icy-cyan crystal flash (#38BDF8, #F8FAFC) erupting at center roadway beside amazed Leo (#FACC15, #2563EB) standing right sidewalk; mint-green storefront (#6EE7B7) left midground, pastel stone park archway visible right horizon; bright late-morning 5600K sunlight from upper-right-front at 50 degrees elevation casting short soft shadows consistently toward screen-left-rear, clear pale pastel-blue sky (#BAE6FD).",
+      "end_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, heroic low-angle tilt-up frame: one towering 20-foot blocky faceted Diamond Golem (#38BDF8, #BAE6FD) with glowing white inner energy seams (#F8FAFC) and comical large white googly eyes (#FFFFFF) with black pupils (#111827) planted boldly across center roadway facing screen-left, tiny amazed Leo standing near its shin; mint-green storefront (#6EE7B7) lower left and pastel stone park archway right behind; consistent 5600K sunlight and crisp crystalline specular highlights.",
+      "motion_only_i2v_prompt": "Single dramatic upward crystal assembly and tilt-up camera reveal as icy-cyan facets lock into place forming the towering 20-foot Diamond Golem planting both chunky feet solidly on the asphalt.",
+      "outputs": {
+        "start_frame": "shots/S04B/start.png",
+        "end_frame": "shots/S04B/end.png",
+        "silent_clip": "shots/S04B/clip.mp4"
+      },
+      "qa_notes": ""
+    },
+    {
+      "shot_id": "S05A",
+      "timecode": "27.40-29.80",
+      "duration_seconds": 2.4,
+      "attempt": 1,
+      "status": "MUXED_FINAL",
+      "reference_turnarounds": [
+        "series/leo-and-the-rock/bible/assets/PEBBLE_Golem_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/VEH_IceCreamTruck_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/LEO_Base_turnaround.png"
+      ],
+      "landmarks": [
+        "LM_LAMPS_TREES",
+        "LM_PARK_ARCHWAY"
+      ],
+      "screen_vector": "impact brace halting L->R truck ahead of park archway",
+      "start_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, sidewalk-axis medium-wide action shot: towering 20-foot blocky icy-cyan Diamond Golem (#38BDF8, #BAE6FD, #F8FAFC) with large white googly eyes braced wide on asphalt roadway facing screen-left, giant palms meeting the front bumper of the runaway pastel-pink and cream ice cream truck (#F9A8D4, #FEF3C7) rolling rightward with puffing blocky dust (#E5E7EB); Leo watching right sidewalk, green streetlamps (#166534) and voxel trees (#22C55E) curb, pastel stone park archway safely right behind; bright late-morning 5600K sunlight from upper-right-front at 50 degrees elevation casting short soft shadows consistently toward screen-left-rear.",
+      "end_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, identical sidewalk-axis action framing: Diamond Golem standing rock-solid firmly holding the completely stopped pastel-pink ice cream truck bumper cleanly ahead of the pastel stone park archway, settling blocky white dust clouds (#E5E7EB) rising around the tires, joyful Leo cheering near curb; identical green streetlamps (#166534), voxel trees (#22C55E), and consistent 5600K daylight shadows screen-left-rear.",
+      "motion_only_i2v_prompt": "Single firm heroic stop motion: the Diamond Golem absorbs the ice cream truck's forward momentum smoothly in both crystalline palms bringing it to a gentle solid halt while blocky dust clouds puff upward around the tires; brief micro camera shake on contact.",
+      "outputs": {
+        "start_frame": "shots/S05A/start.png",
+        "end_frame": "shots/S05A/end.png",
+        "silent_clip": "shots/S05A/clip.mp4"
+      },
+      "qa_notes": "Silent 2.4s visual impact beat aligned with VO pause."
+    },
+    {
+      "shot_id": "S05B",
+      "timecode": "29.80-32.50",
+      "duration_seconds": 2.7,
+      "attempt": 1,
+      "status": "MUXED_FINAL",
+      "reference_turnarounds": [
+        "series/leo-and-the-rock/bible/assets/BG_TownCrowd_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/BG_Bystanders_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PEBBLE_Golem_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/VEH_IceCreamTruck_turnaround.png"
+      ],
+      "landmarks": [
+        "LM_MINT_STOREFRONT",
+        "LM_PARK_ARCHWAY"
+      ],
+      "screen_vector": "celebratory slight pan across cheering town crowd",
+      "start_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, sunlit avenue celebratory medium-wide shot: four joyful blocky Roblox town kid avatars (yellow tee #FDE047, teal hoodie #14B8A6, coral jacket #FB7185, lilac sweater #C084FC) alongside the crowned purple-jacket avatar and red-cap green-shirt avatar cheering excitedly on the tan sidewalk beside the halted pastel-pink ice cream truck (#F9A8D4) and smiling 20-foot icy-cyan Diamond Golem (#38BDF8, #BAE6FD); mint-green storefront (#6EE7B7) left, pastel stone park archway right behind; bright late-morning 5600K sunlight from upper-right-front at 50 degrees elevation casting short soft shadows consistently toward screen-left-rear, clear pale pastel-blue sky (#BAE6FD).",
+      "end_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, matching celebratory framing slightly panned right: all six cheering town avatars jumping joyfully with arms raised skyward around the halted pastel ice cream truck and proud googly-eyed Diamond Golem beaming down over them; identical mint-green storefront (#6EE7B7), pastel stone park archway, and consistent 5600K daylight shadows screen-left-rear.",
+      "motion_only_i2v_prompt": "Single joyful celebratory hop motion as the cheering town crowd jumps together waving arms skyward while the Diamond Golem nods happily behind the parked ice cream truck; gentle slight pan right.",
+      "outputs": {
+        "start_frame": "shots/S05B/start.png",
+        "end_frame": "shots/S05B/end.png",
+        "silent_clip": "shots/S05B/clip.mp4"
+      },
+      "qa_notes": "Crowd cheer VO beat."
+    },
+    {
+      "shot_id": "S05C",
+      "timecode": "32.50-35.20",
+      "duration_seconds": 2.7,
+      "attempt": 1,
+      "status": "MUXED_FINAL",
+      "reference_turnarounds": [
+        "series/leo-and-the-rock/bible/assets/LEO_Base_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/PEBBLE_Golem_turnaround.png",
+        "series/leo-and-the-rock/bible/assets/BG_TownCrowd_turnaround.png"
+      ],
+      "landmarks": [
+        "LM_MINT_STOREFRONT",
+        "LM_LAMPS_TREES",
+        "LM_PARK_ARCHWAY"
+      ],
+      "screen_vector": "gentle 5 percent outro pull-back",
+      "start_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, upbeat hero medium shot centered on tan concrete sidewalk (#E7D5B8): Leo (#FACC15, #2563EB, #374151, scuffed slate-gray sneakers #6B7280) grinning brightly straight at camera with hands proudly on hips, towering 20-foot icy-cyan Diamond Golem (#38BDF8, #BAE6FD, #F8FAFC) with happy large googly eyes beaming directly behind him, smiling cheering town kids softly behind along the curb; mint-green storefront (#6EE7B7) left, green fluted streetlamps (#166534) and voxel trees (#22C55E) right, pastel stone park archway far right; bright late-morning 5600K sunlight from upper-right-front at 50 degrees elevation casting short soft shadows consistently toward screen-left-rear, clear pale pastel-blue sky (#BAE6FD).",
+      "end_frame_prompt": "9:16 vertical stylized 3D blocky Roblox render, slightly wider 5 percent pull-back finale frame holding clean breathing room at bottom edge for karaoke captions: Leo smiling confidently center foreground beneath the proud towering Diamond Golem and sunlit suburban town celebration; identical mint-green storefront (#6EE7B7), green streetlamps (#166534), voxel trees (#22C55E), far right park archway, and consistent 5600K daylight shadows screen-left-rear.",
+      "motion_only_i2v_prompt": "Gentle smooth 5 percent camera pull-back framing Leo smiling proudly straight at the viewer while the towering Diamond Golem gently rests hands on hips beaming behind him; crisp locked daylight.",
+      "outputs": {
+        "start_frame": "shots/S05C/start.png",
+        "end_frame": "shots/S05C/end.png",
+        "silent_clip": "shots/S05C/clip.mp4"
+      },
+      "qa_notes": "Outro CTA beat."
+    }
+  ]
+}
